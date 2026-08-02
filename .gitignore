@@ -6,3 +6,11 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+streamlit_dashboard/venv/
+streamlit_dashboard/__pycache__/
+.pytest_cache/

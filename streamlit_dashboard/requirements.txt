@@ -1,0 +1,19 @@
+# Telecom Churn Intelligence Hub — Python Requirements
+# =====================================================
+# Install everything:  pip install -r requirements.txt
+# Minimum install:     pip install streamlit pandas numpy plotly scikit-learn
+#
+# Then run:            streamlit run dashboard.py
+
+# ── Core (required for all 7 pages) ───────────────────────────────────────────
+streamlit>=1.35.0
+pandas>=2.1.0
+numpy>=1.26.0
+plotly>=5.18.0
+scikit-learn>=1.4.0
+
+# ── Enhanced features (optional but recommended) ───────────────────────────────
+xgboost>=2.0.0          # Better model (XGBoost page) — falls back to GradientBoosting
+matplotlib>=3.8.0       # Required by SHAP plots
+shap>=0.45.0            # SHAP beeswarm + waterfall (Page 5) — falls back to bar chart
+lifelines>=0.27.0       # Exact Kaplan-Meier curves with CI (Page 6) — falls back to approx
