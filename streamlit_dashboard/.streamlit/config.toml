@@ -6,8 +6,4 @@ textColor        = "#e2e1f5"
 font             = "sans serif"
 
 [client]
-showErrorDetails = false
-
-[server]
-headless = true
-port = 5125
+showErrorDetails = true
